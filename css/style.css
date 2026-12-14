@@ -315,11 +315,13 @@ nav ul li a.active::after {
 /* 学术链接圆钮 */
 .profile-links { display: flex; gap: 12px; margin-bottom: 26px; flex-wrap: wrap; }
 .profile-links a {
-  width: 42px; height: 42px;
+  min-height: 42px;
+  padding: 8px 16px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 50%;
+  gap: 8px;
+  border-radius: 30px;
   background: var(--surface-2);
   border: 1px solid var(--border);
   color: var(--text-soft);

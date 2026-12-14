@@ -72,10 +72,6 @@ document.addEventListener('DOMContentLoaded', function () {
     setLang('zh');
   }
 
-  /* 6. 最后更新时间 */
-  const lastUpdated = document.getElementById('last-updated');
-  if (lastUpdated) lastUpdated.textContent = new Date().toISOString().split('T')[0];
-
   /* 7. 粒子网络背景（hero / page-hero 的 .bg-canvas） */
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function initParticles(canvas) {
